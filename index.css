@@ -1,0 +1,23 @@
+*{
+    margin: auto;
+    padding: 0%;
+    background: #b4ccf8;
+}
+
+ nav{
+    display: flex;
+    
+ }
+ nav :hover {
+  color: yellow;
+}
+h1{
+    margin-top: 30%;
+}
+button{
+    padding: 5px;
+    margin-top: 1%;
+    background: #000000;
+    color: rgb(255, 255, 255);
+    border-radius: 20%;
+}
